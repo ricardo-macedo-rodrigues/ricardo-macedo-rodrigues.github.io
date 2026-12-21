@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ricardo Macedo Rodrigues – Career infographic</title>
-<meta name="claude:search" content="Interactive career infographic for a senior IBM MQ engineer. A flowchart links professional foundation, an automation framework and a certification to combined expertise and six career directions. Selecting any box opens a short explanation, and the footer links to LinkedIn and Credly profiles. Light blue and gold professional style, like a résumé one-pager.">
+<meta name="claude:search" content="Interactive career infographic for a senior IBM MQ engineer. A flowchart links professional foundation, an automation framework and two certifications to combined expertise and six career directions. Selecting any box opens a short explanation, and the footer links to LinkedIn and Credly profiles. Light blue and gold professional style, like a résumé one-pager.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -29,7 +29,7 @@ header small{display:block;margin-top:10px;color:#C9D8F0;font-size:14px}
 </style>
 <header>
 <h1>Ricardo Macedo Rodrigues</h1>
-<p>Senior IBM MQ Engineer · Infrastructure Automation</p>
+<p>Senior IBM MQ Engineer · Infrastructure Automation · Cloud Architecture</p>
 <small>Select any box to read more</small>
 </header>
 
@@ -49,8 +49,8 @@ header small{display:block;margin-top:10px;color:#C9D8F0;font-size:14px}
 .s b{color:var(--blue)}
 .gold{background:var(--goldbg);border-color:var(--gold)}
 .gold .lb,.gold .s b{color:var(--goldink)}
-.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
-@media(max-width:560px){.pair{grid-template-columns:minmax(0,1fr);gap:14px}.split,.merge{display:none}.v2{display:block!important}}
+.pair{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+@media(max-width:760px){.pair{grid-template-columns:minmax(0,1fr);gap:14px}.split,.merge{display:none}.v2{display:block!important}}
 .split,.merge{position:relative;height:56px}
 .split i,.merge i{position:absolute;background:var(--blue)}
 .v,.v2{width:4px;height:34px;margin:0 auto;background:var(--blue)}
@@ -63,6 +63,7 @@ header small{display:block;margin-top:10px;color:#C9D8F0;font-size:14px}
 .tiles .ic svg{width:28px;height:28px}
 .tiles .t{font-size:17px}
 @media(max-width:480px){.tiles .box{flex-direction:column;text-align:center;padding:14px 10px;gap:8px}.tiles .t{font-size:16px}.box{padding:16px;gap:14px}.ic{width:52px;height:52px}.ic svg{width:30px;height:30px}}
+.pair .box{flex-direction:column;align-items:flex-start;padding:16px;gap:12px}.pair .t{font-size:clamp(18px,2vw,24px)}
 </style>
 <main class="wrap">
 <div class="flow" id="flow">
@@ -72,7 +73,7 @@ header small{display:block;margin-top:10px;color:#C9D8F0;font-size:14px}
 <span><span class="lb">Professional foundation</span><span class="t">Senior IBM MQ Engineer &amp; SME</span><span class="s"><b>35+ years</b> of enterprise IT experience</span></span>
 </button>
 
-<div class="split" aria-hidden="true"><i style="left:50%;top:0;width:4px;height:28px;margin-left:-2px"></i><i style="left:25%;right:25%;top:26px;height:4px"></i><i style="left:25%;top:26px;width:4px;height:30px;margin-left:-2px"></i><i style="left:75%;top:26px;width:4px;height:30px;margin-left:-2px"></i></div>
+<div class="split" aria-hidden="true"><i style="left:50%;top:0;width:4px;height:28px;margin-left:-2px"></i><i style="left:16.666%;right:16.666%;top:26px;height:4px"></i><i style="left:16.666%;top:26px;width:4px;height:30px;margin-left:-2px"></i><i style="left:83.333%;top:26px;width:4px;height:30px;margin-left:-2px"></i><i style="left:50%;top:26px;width:4px;height:30px;margin-left:-2px"></i></div>
 <div class="v2" aria-hidden="true"></div>
 
 <div class="pair">
@@ -84,14 +85,18 @@ header small{display:block;margin-top:10px;color:#C9D8F0;font-size:14px}
 <span class="ic g"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M9.5 9l1.8 1.8L15 7.2M8.5 14.2L7 22l5-3 5 3-1.5-7.8"/></svg></span>
 <span><span class="lb">Validated competencies</span><span class="t">CompTIA AutoOps+</span><span class="s"><b>813</b> score · December 2026</span></span>
 </button>
+<button class="box gold" data-k="aws" aria-pressed="false" aria-controls="panel">
+<span class="ic g"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18a5 5 0 1 1 1-10 6 6 0 0 1 11 2 4 4 0 0 1 0 8z"/><path d="m9 13 2 2 4-4"/></svg></span>
+<span><span class="lb">Cloud architecture</span><span class="t">AWS Solutions Architect</span><span class="s">Associate · SAA-C03 · December 2026</span></span>
+</button>
 </div>
 
-<div class="merge" aria-hidden="true"><i style="left:25%;top:0;width:4px;height:28px;margin-left:-2px"></i><i style="left:75%;top:0;width:4px;height:28px;margin-left:-2px"></i><i style="left:25%;right:25%;top:26px;height:4px"></i><i style="left:50%;top:26px;width:4px;height:30px;margin-left:-2px"></i></div>
+<div class="merge" aria-hidden="true"><i style="left:50%;top:0;width:4px;height:28px;margin-left:-2px"></i><i style="left:16.666%;top:0;width:4px;height:28px;margin-left:-2px"></i><i style="left:83.333%;top:0;width:4px;height:28px;margin-left:-2px"></i><i style="left:16.666%;right:16.666%;top:26px;height:4px"></i><i style="left:50%;top:26px;width:4px;height:30px;margin-left:-2px"></i></div>
 <div class="v2" aria-hidden="true"></div>
 
 <button class="box" data-k="combined" aria-pressed="false" aria-controls="panel">
 <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/><path d="M3 17.5l9 5 9-5"/></svg></span>
-<span><span class="lb">Combined expertise</span><span class="t">Enterprise Middleware &amp; Automation</span><span class="s">IBM MQ · Linux &amp; UNIX · HA/DR · TLS · AWS Outposts</span></span>
+<span><span class="lb">Combined expertise</span><span class="t">Enterprise Middleware, Cloud Architecture &amp; Automation</span><span class="s">IBM MQ · Linux &amp; UNIX · HA/DR · TLS · AWS Outposts</span></span>
 </button>
 
 <div class="v" aria-hidden="true"></div>
@@ -145,19 +150,20 @@ const tiles=[
 {k:'t-au',i:'au',n:'Infrastructure Automation'},
 {k:'t-pl',i:'pl',n:'Platform Engineering'},
 {k:'t-sy',i:'sy',n:'Systems Engineering'},
-{k:'t-ar',i:'ar',n:'Infrastructure Architecture'},
+{k:'t-ar',i:'ar',n:'Cloud & Infrastructure Architecture'},
 {k:'t-co',i:'co',n:'Technical Consulting'}];
 document.getElementById('tiles').innerHTML=tiles.map(t=>`<button class="box" data-k="${t.k}" aria-pressed="false" aria-controls="panel"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true">${ic[t.i]}</svg></span><span class="t">${t.n}</span></button>`).join('');
 const D={
 foundation:{l:'Professional foundation',h:'Senior IBM MQ Engineer & SME',b:`<p>More than 35 years in enterprise IT, starting in 1990, across telecommunications, aviation, financial services, insurance, energy and the public sector.</p><ul><li>L3 IBM MQ engineering and production support for AT&amp;T U.S. messaging environments, through DXC Technology since 2023 and Kyndryl before that.</li><li>IBM MQ across Linux, AIX, HP-UX, Solaris, Windows and z/OS integration.</li><li>High availability and disaster recovery, TLS security and complex incident resolution.</li></ul>`,a:[LI,'Full experience on LinkedIn']},
 mqaif:{l:'Practical engineering',h:'MQ-AIF · IBM MQ Automated Installation Framework',b:`<p>A non-interactive framework that prepares and validates fresh hosts for IBM MQ queue manager migrations from on-premises to AWS Outposts.</p><ul><li>One parameterized command checks prerequisites and filesystems, verifies media integrity, installs IBM MQ 9.4.0.15 LTS on RHEL 9.8, and configures the queue manager, listener and monitoring.</li><li>Validated in a live project run (v0.3.0-beta.16): about 10 minutes end to end, 83 MQ objects created with zero failures, all scripted checks passed.</li><li>Migrating existing MQ objects and authorities is a separate workstream.</li></ul>`},
 autoops:{l:'Validated competencies',h:'CompTIA AutoOps+ certified',b:`<p>Passed exam AT0-001 in December 2026 with a score of 813 (600 required).</p><ul><li>Infrastructure automation and configuration management.</li><li>Infrastructure as Code and orchestration.</li><li>Continuous integration and continuous delivery (CI/CD) practices.</li></ul>`,a:[CR,'Verify credentials on Credly']},
-combined:{l:'Combined expertise',h:'Enterprise Middleware & Automation',b:`<p>Deep IBM MQ knowledge combined with decades of platform work and modern automation. That mix gives an end-to-end view, from the operating system and network through middleware, security and applications.</p><ul><li>IBM MQ administration, clustering and HA/DR.</li><li>Linux and UNIX platforms (RHEL, SLES, AIX, HP-UX, Solaris).</li><li>TLS and certificate security.</li><li>Automated, repeatable builds for AWS Outposts.</li></ul>`},
+aws:{l:'Cloud architecture',h:'AWS Certified Solutions Architect – Associate',b:`<p>Earned the SAA-C03 certification on December 21, 2026, valid through December 21, 2029.</p><ul><li>Design secure, resilient, high-performing and cost-optimized AWS architectures.</li><li>Apply AWS networking, compute, storage and identity concepts to enterprise middleware and hybrid cloud environments.</li><li>Support architecture decisions for IBM MQ workloads on AWS Outposts.</li></ul>`,a:[CR,'Verify credentials on Credly']},
+combined:{l:'Combined expertise',h:'Enterprise Middleware, Cloud Architecture & Automation',b:`<p>Deep IBM MQ knowledge combined with decades of platform work, modern automation and AWS cloud architecture knowledge. That mix gives an end-to-end view, from the operating system and network through middleware, security and applications.</p><ul><li>IBM MQ administration, clustering and HA/DR.</li><li>Linux and UNIX platforms (RHEL, SLES, AIX, HP-UX, Solaris).</li><li>TLS and certificate security.</li><li>Automated, repeatable builds for AWS Outposts.</li><li>AWS architecture: security, resilience, performance and cost optimization.</li></ul>`},
 't-mw':{l:'Career direction',h:'Middleware Engineering',b:`<p>Designing, running and improving enterprise messaging and integration platforms, with IBM MQ at the core and production-grade reliability as the goal.</p>`},
 't-au':{l:'Career direction',h:'Infrastructure Automation',b:`<p>Turning manual infrastructure work into repeatable, tested automation, as MQ-AIF did for IBM MQ installations. Backed by the CompTIA AutoOps+ certification.</p>`},
 't-pl':{l:'Career direction',h:'Platform Engineering',b:`<p>Building standardized, self-service platforms that application teams can rely on, combining middleware depth with automated provisioning.</p>`},
 't-sy':{l:'Career direction',h:'Systems Engineering',b:`<p>Decades of Linux and UNIX administration across RHEL, SLES, AIX, HP-UX and Solaris, plus virtualization, storage and clustering.</p>`},
-'t-ar':{l:'Career direction',h:'Infrastructure Architecture',b:`<p>Designing resilient environments: HA/DR topology, MQ clustering, security, and migration paths from on-premises to AWS Outposts.</p>`},
+'t-ar':{l:'Career direction',h:'Cloud & Infrastructure Architecture',b:`<p>Designing resilient environments: HA/DR topology, MQ clustering, security, and migration paths from on-premises to AWS Outposts.</p>`},
 't-co':{l:'Career direction',h:'Technical Consulting',b:`<p>Evidence-based diagnosis, clear technical reports and cross-team coordination during critical incidents, helping clients find root causes and decide next steps.</p>`}};
 const P=document.getElementById('panel'),lb=document.getElementById('p-lb'),h=document.getElementById('p-h'),b=document.getElementById('p-b');
 function show(k,focus){
